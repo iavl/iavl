@@ -31,13 +31,16 @@ I've worked on smart contracts, DeFi protocols, Solana programs, public chains, 
 
 ## 💬 Let's Connect
 
-If you're interested in my work or would like to exchange ideas about blockchain, smart contracts, protocol security, DeFi, Solana, or L2 infrastructure, feel free to reach out.
+If you're interested in my work or would like to exchange ideas about blockchain, smart contracts, protocol security, DeFi, Solana, or L2 infrastructure, feel free to reach out. 
 
 <a href="https://t.me/iavldev">
   <img src="https://img.shields.io/badge/Telegram-%40iavldev-26A5E4?style=flat-square&logo=telegram&logoColor=white" />
 </a>
 <a href="mailto:iavl@proton.me">
-<img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white">
+  <img src="https://img.shields.io/badge/Email-iavl%40proton.me-D14836?style=flat-square&logo=gmail&logoColor=white" />
+</a>
+<a href="https://calendar.app.google/jtTaUjNLtxvnbAMZA">
+  <img src="https://img.shields.io/badge/Book_a_meeting-Google_Calendar-4285F4?style=flat-square&logo=googlecalendar&logoColor=white" />
 </a>
 
 ---
