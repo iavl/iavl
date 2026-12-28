@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 168 38" width="168" height="38" fill="none" role="img" aria-label="Book a call ↗">
+  <rect x="0.5" y="0.5" width="167" height="37" rx="6" fill="#0F141B" stroke="#1E2936" stroke-width="1"/>
+  <g transform="translate(14, 11)" fill="#8696A7">
+    <g transform="scale(0.6667)"><path d="M7 2a1 1 0 0 1 1 1v1h8V3a1 1 0 1 1 2 0v1h1.5A2.5 2.5 0 0 1 22 6.5v13A2.5 2.5 0 0 1 19.5 22h-15A2.5 2.5 0 0 1 2 19.5v-13A2.5 2.5 0 0 1 4.5 4H6V3a1 1 0 0 1 1-1Zm12.5 8h-15v9.5a.5.5 0 0 0 .5.5h14a.5.5 0 0 0 .5-.5V10ZM4.5 6a.5.5 0 0 0-.5.5V8h16V6.5a.5.5 0 0 0-.5-.5h-15Z"/></g>
+  </g>
+  <text x="38" y="23.5" fill="#B9C5D2" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace' font-size="12.5" font-weight="500">Book a call ↗</text>
+</svg>

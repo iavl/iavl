@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 232" width="860" height="232" fill="none" role="img" aria-label="Albert (@iavl) — Senior Protocol &amp; Execution-Layer Engineer · Smart Contract Security">
+  <defs>
+    <radialGradient id="glow-light" cx="14%" cy="-8%" r="62%">
+      <stop offset="0%" stop-color="#0B5D4B" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#0B5D4B" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="clip-light">
+      <rect x="0.5" y="0.5" width="859" height="231" rx="10"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#clip-light)">
+    <rect x="0" y="0" width="860" height="232" fill="#F6F8F9"/>
+    <rect x="0" y="0" width="860" height="232" fill="url(#glow-light)"/>
+  <line x1="108" y1="0" x2="108" y2="232" stroke="rgba(11, 18, 24, 0.035)" stroke-width="1"/>
+  <line x1="216" y1="0" x2="216" y2="232" stroke="rgba(11, 18, 24, 0.035)" stroke-width="1"/>
+  <line x1="324" y1="0" x2="324" y2="232" stroke="rgba(11, 18, 24, 0.035)" stroke-width="1"/>
+  <line x1="432" y1="0" x2="432" y2="232" stroke="rgba(11, 18, 24, 0.035)" stroke-width="1"/>
+  <line x1="540" y1="0" x2="540" y2="232" stroke="rgba(11, 18, 24, 0.035)" stroke-width="1"/>
+  <line x1="648" y1="0" x2="648" y2="232" stroke="rgba(11, 18, 24, 0.035)" stroke-width="1"/>
+  <line x1="756" y1="0" x2="756" y2="232" stroke="rgba(11, 18, 24, 0.035)" stroke-width="1"/>
+    <line x1="0" y1="56" x2="860" y2="56" stroke="#E4EBEF" stroke-width="1"/>
+
+    <!-- Top bar: Brand Monogram + Handle + Status -->
+    <g transform="translate(32, 15)">
+      <rect width="26" height="26" rx="5" fill="#FFFFFF" stroke="#D5DFE6" stroke-width="1.2"/>
+      <path d="M6.9 19.9 13 6.1l6.1 13.8h-2.7L13 11.6l-3.4 8.3H6.9Z" fill="#0B5D4B"/>
+      <rect x="10.4" y="15.6" width="5.2" height="1.65" fill="#0B1218"/>
+      <text x="36" y="17.5" fill="#0B1218" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace' font-size="13.5" font-weight="600" letter-spacing="-0.2">iavl</text>
+      <line x1="76" y1="5" x2="76" y2="21" stroke="#D5DFE6" stroke-width="1"/>
+      <text x="86" y="17.5" fill="#4E5E6D" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="12.5" font-weight="500">Protocol &amp; Execution Systems</text>
+    </g>
+
+    <text x="828" y="32.5" text-anchor="end" fill="#4E5E6D" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace' font-size="11.5">UTC+8 · Remote · Open to protocol &amp; security roles</text>
+
+    <!-- Primary Editorial Masthead -->
+    <text x="32" y="114" fill="#0B1218" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="44" font-weight="700" letter-spacing="-1.4">Albert</text>
+    <text x="32" y="144" fill="#0B5D4B" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="15" font-weight="600" letter-spacing="-0.2">Senior Protocol &amp; Execution-Layer Engineer · Smart Contract Security</text>
+    <text x="32" y="174" fill="#283541" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="13" font-weight="400">9+ years shipping mainnet Solidity protocols and Go execution clients</text>
+    <text x="32" y="195" fill="#283541" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="13" font-weight="400">with zero user funds lost, backed by PoC-verified DeFi security research.</text>
+
+    <!-- Right Architectural Systems Blueprint (3-Layer Stack Schematic) -->
+    <g transform="translate(564, 76)">
+      <!-- Vertical bus line -->
+      <line x1="12" y1="18" x2="12" y2="118" stroke="#D5DFE6" stroke-width="1.5"/>
+      <line x1="12" y1="18" x2="12" y2="68" stroke="#0B5D4B" stroke-width="1.5"/>
+
+      <!-- Layer 1: Protocol -->
+      <rect x="26" y="0" width="238" height="36" rx="5" fill="#FFFFFF" stroke="#D5DFE6" stroke-width="1"/>
+      <circle cx="12" cy="18" r="4" fill="#FFFFFF" stroke="#0B5D4B" stroke-width="2"/>
+      <line x1="16" y1="18" x2="26" y2="18" stroke="#0B5D4B" stroke-width="1.2"/>
+      <text x="38" y="15" fill="#0B1218" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace' font-size="11.5" font-weight="600">EVM Protocols</text>
+      <text x="38" y="28.5" fill="#4E5E6D" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace' font-size="9.8">Solidity · Staking · ERC-4626</text>
+
+      <!-- Layer 2: Execution -->
+      <rect x="26" y="50" width="238" height="36" rx="5" fill="#FFFFFF" stroke="#D5DFE6" stroke-width="1"/>
+      <circle cx="12" cy="68" r="4" fill="#FFFFFF" stroke="#0B5D4B" stroke-width="2"/>
+      <line x1="16" y1="68" x2="26" y2="68" stroke="#0B5D4B" stroke-width="1.2"/>
+      <text x="38" y="65" fill="#0B1218" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace' font-size="11.5" font-weight="600">Execution Clients</text>
+      <text x="38" y="78.5" fill="#4E5E6D" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace' font-size="9.8">Go · op-geth · Alt-DA · Cosmos</text>
+
+      <!-- Layer 3: Security -->
+      <rect x="26" y="100" width="238" height="36" rx="5" fill="#FFFFFF" stroke="#D5DFE6" stroke-width="1"/>
+      <circle cx="12" cy="118" r="4" fill="#FFFFFF" stroke="#D5DFE6" stroke-width="2"/>
+      <line x1="16" y1="118" x2="26" y2="118" stroke="#D5DFE6" stroke-width="1.2"/>
+      <text x="38" y="115" fill="#0B1218" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace' font-size="11.5" font-weight="600">Security Verification</text>
+      <text x="38" y="128.5" fill="#4E5E6D" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace' font-size="9.8">27 Fork PoCs · WhiteHexLabs</text>
+    </g>
+  </g>
+
+  <rect x="0.5" y="0.5" width="859" height="231" rx="10" stroke="#D5DFE6" stroke-width="1"/>
+</svg>

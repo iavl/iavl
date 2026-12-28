@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 174 38" width="174" height="38" fill="none" role="img" aria-label="iavl@proton.me">
+  <rect x="0.5" y="0.5" width="173" height="37" rx="6" fill="#FFFFFF" stroke="#0B5D4B" stroke-width="1"/>
+  <g transform="translate(14, 11)" fill="#0B5D4B">
+    <g transform="scale(0.6667)"><path d="m15.24 8.998 3.656-3.073v15.81H2.482C1.11 21.735 0 20.609 0 19.223V6.944l7.58 6.38a2.186 2.186 0 0 0 2.871-.042l4.792-4.284h-.003zm-5.456 3.538 1.809-1.616a2.438 2.438 0 0 1-1.178-.533L.905 2.395A.552.552 0 0 0 0 2.826v2.811l8.226 6.923a1.186 1.186 0 0 0 1.558-.024zM23.871 2.463a.551.551 0 0 0-.776-.068l-3.199 2.688v16.653h1.623c1.371 0 2.481-1.127 2.481-2.513V2.824a.551.551 0 0 0-.129-.36z"/></g>
+  </g>
+  <text x="38" y="23.5" fill="#0B1218" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace' font-size="12.5" font-weight="500">iavl@proton.me</text>
+</svg>

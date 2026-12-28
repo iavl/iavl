@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 170" width="860" height="170" fill="none" role="img" aria-label="Three engineering layers: Core EVM Protocols, Execution Layer Clients, and Security Verification">
+  <rect x="0.5" y="0.5" width="859" height="169" rx="8" fill="#0F141B" stroke="#1E2936" stroke-width="1"/>
+
+  <!-- Column dividers -->
+  <line x1="287" y1="0" x2="287" y2="170" stroke="#1E2936" stroke-width="1"/>
+  <line x1="573" y1="0" x2="573" y2="170" stroke="#1E2936" stroke-width="1"/>
+
+  <!-- Top accent ticks -->
+  <rect x="24" y="0.5" width="36" height="2.5" fill="#34D399"/>
+  <rect x="311" y="0.5" width="36" height="2.5" fill="#34D399"/>
+  <rect x="597" y="0.5" width="36" height="2.5" fill="#34D399"/>
+
+  <!-- Column 1: Core EVM Protocols -->
+  <text x="24" y="34" fill="#ECF1F5" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="14.5" font-weight="700">Protocol Architecture</text>
+  <text x="24" y="54" fill="#8696A7" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace' font-size="10.8">Solidity · EVM · Mainnet</text>
+  <text x="24" y="80" fill="#B9C5D2" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="12.5">Epoch staking and slashing, ERC-4626</text>
+  <text x="24" y="98" fill="#B9C5D2" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="12.5">yield vaults, threshold bridges, and</text>
+  <text x="24" y="116" fill="#B9C5D2" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="12.5">ERC-7201 upgradeable proxy systems.</text>
+  <text x="24" y="147" fill="#34D399" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace' font-size="10.5">0 funds lost · 500+ Foundry tests</text>
+
+  <!-- Column 2: Execution & Chain Internals -->
+  <text x="311" y="34" fill="#ECF1F5" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="14.5" font-weight="700">Execution Layer &amp; Clients</text>
+  <text x="311" y="54" fill="#8696A7" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace' font-size="10.8">Go · OP Stack · Cosmos · Rust</text>
+  <text x="311" y="80" fill="#B9C5D2" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="12.5">op-geth StateDB native ERC-20 gas,</text>
+  <text x="311" y="98" fill="#B9C5D2" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="12.5">NEAR / Celestia Alt-DA, Clique 1s</text>
+  <text x="311" y="116" fill="#B9C5D2" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="12.5">clients, Cosmos EVM, Solana Anchor.</text>
+  <text x="311" y="147" fill="#34D399" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace' font-size="10.5">RSS3 · Crossbell · NetCloth · GXChain</text>
+
+  <!-- Column 3: Security & Verification -->
+  <text x="597" y="34" fill="#ECF1F5" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="14.5" font-weight="700">Security &amp; Audit Tooling</text>
+  <text x="597" y="54" fill="#8696A7" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace' font-size="10.8">Foundry · Slither · Aderyn · Mythril</text>
+  <text x="597" y="80" fill="#B9C5D2" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="12.5">Trust-boundary threat modeling, CI</text>
+  <text x="597" y="98" fill="#B9C5D2" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="12.5">storage-layout diffing, and staged</text>
+  <text x="597" y="116" fill="#B9C5D2" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="12.5">AI auditing gated on fork PoCs.</text>
+  <text x="597" y="147" fill="#34D399" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace' font-size="10.5">27 reports · 15+ live DeFi protocols</text>
+</svg>
