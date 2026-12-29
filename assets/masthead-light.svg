@@ -50,7 +50,7 @@
       <circle cx="12" cy="18" r="4" fill="#FFFFFF" stroke="#0B5D4B" stroke-width="2"/>
       <line x1="16" y1="18" x2="26" y2="18" stroke="#0B5D4B" stroke-width="1.2"/>
       <text x="38" y="15" fill="#0B1218" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace' font-size="11.5" font-weight="600">EVM Protocols</text>
-      <text x="38" y="28.5" fill="#4E5E6D" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace' font-size="9.8">Solidity · Staking · ERC-4626</text>
+      <text x="38" y="28.5" fill="#4E5E6D" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace' font-size="9.8">Solidity</text>
 
       <!-- Layer 2: Execution -->
       <rect x="26" y="50" width="238" height="36" rx="5" fill="#FFFFFF" stroke="#D5DFE6" stroke-width="1"/>
